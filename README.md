@@ -24,7 +24,7 @@ git clone https://github.com/YungBenn/keygen
 cd keygen
 
 # Build the binary
-go build -o key main.go
+go build -o keygen main.go
 
 # Install to system PATH (macOS/Linux)
 sudo mv keygen /usr/local/bin/
